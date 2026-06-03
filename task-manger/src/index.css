@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container{
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.row
+{
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.col-6{
+  width: 50%;
+  padding: 0 15px;
+}
+
+.justify-content-center{
+  justify-content: center;
+}
+
+.align-items-center{
+  align-items: center;
+}
+
+ul li
+{
+  list-style: none;
+}
+
+.my-1
+{
+  margin: 1rem 0;
+}
+
+.manager
+{
+  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+  border-radius: 5px;
+  padding: 2rem;
+}
+
+.manager h2
+{
+  text-align: center;
+  font-family: "DM Sans", sans-serif;
+  font-size: 2rem;
+}
+
+.manager form label
+{
+  font-weight: bold;
+  font-family: poppins;
+}
+
+.manager form button
+{
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.manager ul li
+{
+  padding: 0.5rem;
+}
+
+.manager ul li button
+{
+  padding: 0.5rem 1rem;
+  background-color: red;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-left: 1rem;
+}
